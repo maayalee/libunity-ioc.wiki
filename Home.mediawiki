@@ -1,0 +1,1 @@
+libunity-ioc는 역전제어(Inversion of Control) 기법을 처리해주는 라이브러이다. 이곳에서 역전제어란 의존성 주입(Dependency Injection), 의존성 검색(Dependency Lookup) 같은 기법을 모두 포함한 추상화된 개념으로 본다.
